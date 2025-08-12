@@ -1,0 +1,30 @@
+# .gitignore
+
+# Environment variables
+.env
+
+# Python virtual environment
+# Use the name of your venv folder
+restaurant_rag/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VSCode settings
+.vscode/
+
+# Temporary data files from manual scraping
+# We want to keep the final CSVs but not the raw HTML dumps
+backend/data/raw/html_details/
+backend/data/raw/foodpanda_page.html
+
+# Any other raw or temporary files you might have created
+backend/data/raw/restaurants.csv
+backend/data/raw/restaurants_base.csv
+backend/data/raw/restaurants_fully_enriched.csv
+backend/data/processed/restaurants_cleaned.csv
+
+# OS-specific files
+.DS_Store
+Thumbs.db
